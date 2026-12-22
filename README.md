@@ -51,10 +51,10 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[PromptLayer](https://www.promptlayer.com/)** – Prompt management and version control for LLM prompts.
 - **[Promptfoo](https://promptfoo.dev/)** – Tool for testing, evaluating, and benchmarking prompts.
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
-- **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** – Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and compacts logs/JSON to stretch Claude usage limits; zero dependencies.
+-  **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
 
 ## Research & Papers
-
 - **["Language Models are Few-Shot Learners" (GPT-3)](https://arxiv.org/abs/2005.14165)** – Seminal paper introducing GPT-3 and few-shot prompting.
 - **["Prompt Programming for Large Language Models" (2021)](https://arxiv.org/abs/2102.07350)** – Discusses patterns and techniques in prompt engineering.
 - **[Awesome LLM Papers](https://github.com/Hannibal046/Awesome-LLM)** – Curated academic papers on large language models and prompting.
